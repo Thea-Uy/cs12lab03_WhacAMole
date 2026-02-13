@@ -41,7 +41,21 @@ class Mole(Protocol):
     def update_next_turn_state(self) -> None:
         ...
 
+class Hammer(Protocol):
+    power: int
+    width: int
 
+class SimpleMole:
+
+class SimpleHammer:
+    def __init__(self) -> None:
+        self.power: int = 1
+        self.width: int =1
+
+class FastMole:
+class ToughMole:
+class PoisonedMole:
+class ScaredyMole:
 
 
 class WhacAMoleModel:
@@ -78,9 +92,6 @@ class WhacMoleConfig:
     def rng
 
 
-class Hammer(Protocol):
-    power: int
-    width: int
 
 
 class WhacAMoleView:
